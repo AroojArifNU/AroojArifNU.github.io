@@ -435,7 +435,7 @@ h3{font-weight:700;letter-spacing:-.015em}
 (()=>{const root=document.getElementById('smart-grid'),shell=document.getElementById('sg-visual');if(!root||!shell)return;
 const steps=[
 ['Every home has a different pattern.','Smart meters record energy use over time. Patterns vary even among legitimate households, which makes electricity theft difficult to distinguish from normal behavior.'],
-['A strange pattern is not always theft.','Unusual energy records can resemble legitimate changes in daily life. Labelled data also contains far fewer theft examples, so a model may overlook the minority class.'],
+['Why electricity theft is hard to detect.','Normal household electricity use varies throughout the day. Theft examples are also much rarer in labelled data, making it harder for a model to recognise them.'],
 ['Prepare a fairer training distribution.','Hybrid resampling combines majority-class selection or cleaning (NearMiss or Tomek links) and synthetic minority examples (SMOTE variants). Resampling is applied to training data.'],
 ['Two alternative ways to learn.','One approach extracts latent consumption features and tunes tree classifiers with Bayesian optimisation. Another learns time patterns and household attributes together.'],
 ['Flag a case, not a conclusion.','The trained classifier identifies cases for investigation. Unusual readings or a model flag alone do not establish theft; independent verification is needed.']];
