@@ -257,6 +257,16 @@ a:focus-visible,button:focus-visible{outline-color:#8a3d52}
 .contactlinks a[href*="scholar.google.com"]{min-width:0}
 @media(max-width:580px){.eyebrow,#smart-grid .eyebrow{font-size:clamp(.48rem,1.65vw,.72rem);letter-spacing:.04em}.navlinks{gap:12px}}
 </style>
+<style>
+/* Keep the three contact cards and technical skills in single rows. */
+.contactgrid{grid-template-columns:minmax(0,1fr);gap:24px}
+.contactlinks{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.contactlinks a,.contactlinks a[href*="scholar.google.com"]{min-width:0;text-align:center}
+.contactlinks strong,.contactlinks span{white-space:nowrap}
+.skillset{flex-wrap:nowrap;overflow-x:auto;gap:7px;padding-bottom:4px}
+.skillset span{white-space:nowrap;flex:0 0 auto;padding:6px 10px;font-size:clamp(.73rem,1.1vw,.84rem)}
+@media(max-width:580px){.contactlinks{gap:6px}.contactlinks a,.contactlinks a[href*="scholar.google.com"]{padding:12px 4px;min-width:0}.contactlinks strong{font-size:clamp(.65rem,2.5vw,.9rem)}.contactlinks span{display:none}.skillset{gap:6px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
